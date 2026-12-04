@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 환경변수 (API 키 등)
+.env
+
+# 발표 자료 (용량 문제로 저장소 제외)
+docs/

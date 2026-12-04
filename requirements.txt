@@ -1,0 +1,9 @@
+# Python 3.11.15 (Anaconda: practice 환경)
+# 설치: pip install -r requirements.txt
+
+pandas==3.0.1
+numpy==2.4.2
+matplotlib==3.10.8
+scikit-learn==1.7.1
+requests==2.33.1      # 카카오 로컬 API 좌표 변환 (전처리 노트북)
+openpyxl==3.1.5       # 9호선 혼잡도 xlsx 로드 (전처리 노트북)
