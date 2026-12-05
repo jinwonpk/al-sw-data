@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-05T05:32:29.531Z",
+  "testedAt": "2026-12-05T05:57:56.854Z",
   "offline": true,
   "checks": [
     "initial empty upload-only state",
@@ -63,10 +63,29 @@
     }
   },
   "browserErrors": [],
-  "htmlSha256": "1644a269bfaa43bcccf7883bfc9194347b23552650987f1809fafdf526e2261f",
+  "htmlSha256": "414396d735718bf8f2b409dc929add702e222f8549b71b4d55a26d4b43739cb6",
+  "dashboardChecks": [
+    "Three analysis selection cards",
+    "Desktop chart left, conclusions and table right",
+    "Maximum observed gap calculated from displayed groups",
+    "Conclusion lists highest, lowest, relative gap and coverage",
+    "Card selection synchronized",
+    "Pair difference drives conclusion",
+    "Identical groups do not produce misleading gap",
+    "Summary unit follows metric",
+    "Year view respects selected period",
+    "Year conclusion uses actual first and last observed years",
+    "PDF contains each analysis conclusion",
+    "No activity 7 in report",
+    "Long group chart starts at first item and scrolls to last",
+    "390px cards, filters, chart and conclusions fit viewport",
+    "No browser exceptions in new dashboard interactions"
+  ],
+  "dashboardChecksPassed": 15,
+  "referenceReview": "Original voting template with uploaded election.xlsx, parser fetched locally; presentation and analysis code unchanged",
   "pdf": {
-    "pages": 9,
-    "bytes": 190224,
+    "pages": 11,
+    "bytes": 223898,
     "koreanFontMapping": true,
     "recordedScopes": 2,
     "includedAnalyses": 8
